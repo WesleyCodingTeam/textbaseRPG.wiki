@@ -20,7 +20,7 @@ This is documentation of fields and method in our program. BE CAREFUL ABOUT STAT
 `public static int randomNum(int a, int b)`
 
 > ##### Description
-> returns a number greater than equal to a and less than equal to b thus inclusive.
+> returns a random number greater than equal to a and less than equal to b thus inclusive.
 
 > ##### Return
 > Returns `int x` that a ≤ x ≤ b
@@ -31,7 +31,7 @@ This is documentation of fields and method in our program. BE CAREFUL ABOUT STAT
 `public static boolean percentProb(int a)`
 
 > ##### Description
-> input a% and results in `true` or `false` based on the probablity. If `true`, within the probability. If `false`, outside the probability.
+> input a% and results in `true` or `false` based on the probability. If `true`, within the probability. If `false`, outside the probability.
 
 > ##### Return
 > Returns `boolean` type : `true` or `false`
