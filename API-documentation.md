@@ -1,7 +1,7 @@
 # Documentation
 This is documentation of fields and method in our program. BE CAREFUL ABOUT STATIC AND NON-STATIC FIELD AND METHOD.
 
-## Program
+## [Program.java](https://github.com/WesleyCodingTeam/textbaseRPG/blob/master/textbaseRPG/Program.java)
 
 ### Methods
 
@@ -76,6 +76,61 @@ This is documentation of fields and method in our program. BE CAREFUL ABOUT STAT
 
 > ##### Return
 > Returns nothing
+
+***
+
+## [Character.java](https://github.com/WesleyCodingTeam/textbaseRPG/blob/master/textbaseRPG/Character.java)
+
+### Fields
+`static String name; //Character name`
+
+`static String classType; //Character class`
+
+`static int lv; //level`
+
+`static int age; // age`
+
+`static int str; //strength`
+
+`static int wis; //wisdom`
+
+`static int agi; //agility`
+
+`static int hpMax; //maximum HP`
+
+`static int hpNow; //current HP`
+
+`static int mpMax; //maximum MP`
+
+`static int mpNow; //current MP`
+
+`static int atk; //attack damage, this must be calulated in regard to other effects(weapon damage etc.)`
+
+`static int coin; //money`
+
+`static int currentPart; //current part in the story`
+
+`static String currentState; //tells what the charcter is doing idle, fighting, shoping etc.`
+
+### Methods
+
+#### makeStats(multiple parameters)
+`public static void makeStats(String nameChoice, String classTypeChoice, int lvChoice, int ageChoice, int strChoice, int wisChoice, int agiChoice, int hpMaxChoice, int hpNowChoice, int mpMaxChoice, int mpNowChoice, int atkChoice, int coinChoice)`
+> ##### Description
+> declaring field, creating a character
+
+> ##### Return
+> returns nothing
+
+***
+
+#### statPage()
+`public static void statPage()`
+> ##### Description
+> printing out stats of the character
+
+> ##### Return
+> Nothing
 
 ***
 
