@@ -79,6 +79,17 @@ This is documentation of fields and method in our program. BE CAREFUL ABOUT STAT
 
 ***
 
+#### deepCopy(ArrayList<String> list)
+`public static ArrayList<String> deepCopy(ArrayList<String> list)`
+> ##### Description
+> Makes a deep coy of string arraylist. Makes the reference address different
+
+> ##### Return
+> Returns `ArrayList<String>` type
+
+
+***
+
 ## [Character.java](https://github.com/WesleyCodingTeam/textbaseRPG/blob/master/textbaseRPG/Character.java)
 
 ### Fields
